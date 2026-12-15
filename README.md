@@ -8,4 +8,6 @@ git
 //modifiaciones para combinar ramass 
 esta es un commit
 pull
+push para github 
+
 
